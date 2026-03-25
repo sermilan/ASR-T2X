@@ -1,0 +1,24 @@
+[server]
+# 允许外部 IP 访问
+address = "0.0.0.0"
+port = 8501
+
+# 解决跨域和 iframe 问题
+enableCORS = false
+enableXsrfProtection = false
+
+# 无头模式（不自动打开浏览器）
+headless = true
+
+# 增加上传文件大小限制（MB）
+maxUploadSize = 200
+
+# 增加消息大小限制
+maxMessageSize = 200
+
+[browser]
+# 禁用使用统计
+gatherUsageStats = false
+
+# 不自动打开浏览器
+serverAddress = "0.0.0.0"

@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Audio files (user uploaded)
+*.mp3
+*.m4a
+*.wav
+*.mp4
+*.webm
+*.mpeg
+*.mpga
+
+# Output files
+*.xlsx
+*.md
+*.txt
+*.srt
